@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/SemihSamandar">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Developer+%E2%80%94+mostly+Mobile+%26+Web" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+Node.js%2C+Swift%2C+React%2C+React+Native" alt="Typing SVG" />
 </a>
 </p>
 
@@ -12,15 +12,10 @@
 <a href="https://x.com/semihsamandar_"><img src="https://img.shields.io/badge/X-@semihsamandar__-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-<img align="right" width="400" alt="Coding at night" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
+<a href="https://semihsamandar.com"><img width="100%" alt="Apps I've built: Nami, Evia, Notelier, Odak, Metro, Allio, Seyr" src="assets/apps.png" /></a>
 
-### 💻 I'm a Full-Stack Software Developer.
+### 🧰 Languages and tools
 
-- 💼 &nbsp;Mobile Developer at **@witetech**, based in Istanbul.
-- 🔭 &nbsp;Building native iOS/iPadOS apps with **SwiftUI** and cross-platform apps with **React Native + Expo**.
-- 🤖 &nbsp;Into AI integrations: multi-model chat apps, MCP servers and agent workflows.
-- 🌱 &nbsp;Currently digging into **PencilKit**, modern Swift concurrency and **Convex**.
-- 👯 &nbsp;Open to collaborating on mobile & open-source projects.
-- ⚡ &nbsp;Fun fact: I write my best code at night 🌙
-
-<br clear="right" />
+<p>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=swift,ts,js,cs,python,php,react,nextjs,nodejs,express,mongodb,unity&perline=12" alt="Swift, TypeScript, JavaScript, C#, Python, PHP, React, Next.js, Node.js, Express, MongoDB, Unity" /></a>
+</p>
