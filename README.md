@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/SemihSamandar">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+Node.js%2C+Swift%2C+React%2C+React+Native" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=820&lines=Full-Stack+Developer+%E2%80%94+Node.js%2C+Swift%2C+React%2C+React+Native" alt="Typing SVG" />
 </a>
 </p>
 
